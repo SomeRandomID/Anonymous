@@ -1,0 +1,10 @@
+matplotlib
+mediapipe
+numpy
+opencv-python
+pandas
+pillow
+requests
+scipy
+seaborn
+tensorflow

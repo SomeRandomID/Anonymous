@@ -1,0 +1,12 @@
+.venv
+.tens
+.tens-and-cuda
+.ipynb_checkpoints
+training/.vscode
+
+training/dataset/images
+training/dataset/strokes
+training/dataset/combined_strokes
+training/dataset/processed
+
+__pycache__
